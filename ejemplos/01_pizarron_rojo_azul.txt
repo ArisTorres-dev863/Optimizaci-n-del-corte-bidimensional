@@ -1,0 +1,8 @@
+
+Unidad cm
+Franja 5
+Lamina 300 200
+Rotacion si
+Pieza_A 300 50 5 r-b
+Pieza_B 200 90 10 r-b
+#

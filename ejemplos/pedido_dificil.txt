@@ -1,0 +1,11 @@
+
+Unidad cm
+Lamina 240 160
+Franja 15
+Rotacion si
+
+Panel       95     125   5         r-b-v
+Puerta      65     145   6         r-b
+Tapa        125    70    5         b-v
+Tira        55     85    9         r-v
+#

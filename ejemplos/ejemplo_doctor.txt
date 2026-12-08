@@ -1,0 +1,11 @@
+// Ejemplo del doctor (pizarrón)
+//   - 5  piezas 120 x 90, rojo-azul (50/50)
+//   - 10 piezas  90 x 60, rojo-azul
+//   - Lámina (rollo) de 2 m x 3 m, franjas de 5 cm
+Unidad cm
+Lamina 200 300
+Franja 5
+// nombre   ancho  alto  cantidad  colores
+P120x90     90     120   5         r-b
+P90x60      60     90    10        r-b
+#
