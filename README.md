@@ -1,0 +1,1 @@
+# Optimizaci-n-del-corte-bidimensional
